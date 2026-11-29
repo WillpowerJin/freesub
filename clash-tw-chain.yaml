@@ -96,6 +96,38 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
+  server: 211.233.33.228
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
+  server: 130.94.95.126
+  port: 443
+  udp: true
+  type: vless
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
+  tls: true
+  reality-opts:
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  dialer-proxy: 前置选择
 proxy-providers:
   前置订阅:
     type: http
@@ -117,7 +149,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1795964771
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1795996067
     interval: 21600
     proxy: DIRECT
     header:
@@ -161,6 +193,18 @@ proxy-groups:
   use:
   - 前置订阅
   exclude-filter: Trojan
+- name: 家宽自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 30
+  timeout: 2000
+  max-failed-times: 2
+  tolerance: 150
+  lazy: false
+  proxies:
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -177,8 +221,12 @@ proxy-groups:
 - name: PROXIES
   type: select
   proxies:
+  - 家宽自动
   - 全部自动
   - 前置自动
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
