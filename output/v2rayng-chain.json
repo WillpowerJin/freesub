@@ -43,25 +43,6 @@
       "settings": {
         "servers": [
           {
-            "address": "211.233.33.228",
-            "port": 8388,
-            "method": "aes-256-gcm",
-            "password": "qpowi_vip_tunnel_2026_secure"
-          }
-        ]
-      },
-      "streamSettings": {
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n02",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "47.254.170.95",
             "port": 443,
             "method": "2022-blake3-chacha20-poly1305",
@@ -70,38 +51,6 @@
         ]
       },
       "streamSettings": {
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n03",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "130.94.95.126",
-            "port": 443,
-            "users": [
-              {
-                "id": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "navi.bankrate.com",
-          "fingerprint": "chrome",
-          "publicKey": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "shortId": "2da72ce6",
-          "spiderX": ""
-        },
         "sockopt": {
           "dialerProxy": "front-cm"
         }
