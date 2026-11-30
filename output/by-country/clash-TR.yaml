@@ -5,23 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 107.181.155.27
-  port: 2089
+  server: game.celvixo.ir
+  port: 2087
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  type: vless
+  uuid: a5e9a091-262a-48e6-0bc7-977622c228e9
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  server: 45.92.143.5
+  port: 443
+  udp: true
+  type: vless
+  uuid: 32161ae2-1a2d-4016-b765-0057247b366c
+  tls: true
+  reality-opts:
+    public-key: Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE
+    short-id: 246659a22149b0bf
+  servername: b2f3fet.tr2.h1clayd.click
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
 rules:
 - MATCH,PROXIES
