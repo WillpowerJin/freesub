@@ -39,30 +39,22 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "vless",
+      "protocol": "trojan",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "130.94.95.126",
+            "address": "12.217.32.106",
             "port": 443,
-            "users": [
-              {
-                "id": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
-                "encryption": "none"
-              }
-            ]
+            "password": "5DBEA857D0AAD6AF2D056DC38500E67E"
           }
         ]
       },
       "streamSettings": {
         "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "navi.bankrate.com",
-          "fingerprint": "chrome",
-          "publicKey": "UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc",
-          "shortId": "2da72ce6",
-          "spiderX": ""
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "a7x2a06a22.boredgamings.xyz",
+          "allowInsecure": false
         },
         "sockopt": {
           "dialerProxy": "front-cm"
@@ -71,32 +63,18 @@
     },
     {
       "tag": "n02",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "85.237.207.221",
+            "address": "47.254.170.95",
             "port": 443,
-            "users": [
-              {
-                "id": "b59bcb5b-5150-4c6b-9227-681886197014",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dl.google.com",
-          "fingerprint": "random",
-          "publicKey": "lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs",
-          "shortId": "fd2fa5e06670120b",
-          "spiderX": ""
-        },
         "sockopt": {
           "dialerProxy": "front-cm"
         }
@@ -124,6 +102,39 @@
         "wsSettings": {
           "path": "/adac6223",
           "headers": {}
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n04",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "116.213.43.43",
+            "port": 11102,
+            "users": [
+              {
+                "id": "530d31fc-2690-49e4-bfc9-3f991e145008",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.apple.com",
+          "fingerprint": "firefox",
+          "publicKey": "oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0",
+          "shortId": "ed571d022f7bc3bf",
+          "spiderX": ""
         },
         "sockopt": {
           "dialerProxy": "front-cm"

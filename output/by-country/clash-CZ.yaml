@@ -9,7 +9,7 @@ proxies:
   port: 2083
   udp: true
   type: vless
-  uuid: c514a68a-3386-44ff-a2fe-ace2de9fb204
+  uuid: 7933fe1d-c948-4bd5-87b7-b4ba530cf3c4
   tls: true
   servername: onecloudstream.com
   skip-cert-verify: false
@@ -18,7 +18,7 @@ proxies:
   ws-opts:
     path: /vless-ws
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 153.76.190.31
+  server: leviko-nl0341.shopingggg.ir
   port: 2083
   udp: true
   type: vless
