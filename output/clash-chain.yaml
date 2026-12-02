@@ -106,15 +106,6 @@ proxies:
   skip-cert-verify: false
   ip-version: ipv4
   dialer-proxy: 前置选择
-- name: 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
-  server: 47.254.170.95
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  ip-version: ipv4
-  dialer-proxy: 前置选择
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   server: 156.245.236.104
   port: 59317
@@ -124,21 +115,6 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-  ip-version: ipv4
-  dialer-proxy: 前置选择
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 116.213.43.43
-  port: 11102
-  udp: true
-  type: vless
-  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
-    short-id: ed571d022f7bc3bf
-  servername: www.apple.com
-  client-fingerprint: firefox
   ip-version: ipv4
   dialer-proxy: 前置选择
 proxy-providers:
@@ -162,7 +138,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796134173
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796223827
     interval: 21600
     proxy: DIRECT
     header:
@@ -216,7 +192,6 @@ proxy-groups:
   lazy: false
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
 - name: 台湾自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -227,7 +202,6 @@ proxy-groups:
   lazy: false
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -249,9 +223,7 @@ proxy-groups:
   - 全部自动
   - 前置自动
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 05 (移动家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT

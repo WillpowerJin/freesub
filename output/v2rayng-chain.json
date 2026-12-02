@@ -63,25 +63,6 @@
     },
     {
       "tag": "n02",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "47.254.170.95",
-            "port": 443,
-            "method": "2022-blake3-chacha20-poly1305",
-            "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-          }
-        ]
-      },
-      "streamSettings": {
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n03",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -102,39 +83,6 @@
         "wsSettings": {
           "path": "/adac6223",
           "headers": {}
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n04",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "116.213.43.43",
-            "port": 11102,
-            "users": [
-              {
-                "id": "530d31fc-2690-49e4-bfc9-3f991e145008",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.apple.com",
-          "fingerprint": "firefox",
-          "publicKey": "oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0",
-          "shortId": "ed571d022f7bc3bf",
-          "spiderX": ""
         },
         "sockopt": {
           "dialerProxy": "front-cm"
