@@ -106,15 +106,17 @@ proxies:
   skip-cert-verify: false
   ip-version: ipv4
   dialer-proxy: 前置选择
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
-  server: 156.245.236.104
-  port: 59317
+- name: 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
+  server: v2new.nimbaha9.ir
+  port: 8080
   udp: true
   type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
+  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
   network: ws
   ws-opts:
-    path: /adac6223
+    path: /XDS45
+    headers:
+      Host: v2new.nimbaha9.ir
   ip-version: ipv4
   dialer-proxy: 前置选择
 proxy-providers:
@@ -138,7 +140,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796223827
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796325821
     interval: 21600
     proxy: DIRECT
     header:
@@ -192,16 +194,7 @@ proxy-groups:
   lazy: false
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-- name: 台湾自动
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-  interval: 30
-  timeout: 2000
-  max-failed-times: 2
-  tolerance: 150
-  lazy: false
-  proxies:
-  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -219,11 +212,10 @@ proxy-groups:
   type: select
   proxies:
   - 家宽自动
-  - 台湾自动
   - 全部自动
   - 前置自动
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
