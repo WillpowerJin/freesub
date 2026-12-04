@@ -54,7 +54,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "a7x2a06a22.boredgamings.xyz",
-          "allowInsecure": false
+          "allowInsecure": true
         },
         "sockopt": {
           "dialerProxy": "front-cm"
@@ -67,11 +67,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "v2new.nimbaha9.ir",
-            "port": 8080,
+            "address": "156.245.236.104",
+            "port": 59317,
             "users": [
               {
-                "id": "89957791-e6ac-4c07-a2b2-ea0af997a433",
+                "id": "adac6223-170c-4f1c-8f52-88e5b4020673",
                 "encryption": "none"
               }
             ]
@@ -81,10 +81,8 @@
       "streamSettings": {
         "network": "ws",
         "wsSettings": {
-          "path": "/XDS45",
-          "headers": {
-            "Host": "v2new.nimbaha9.ir"
-          }
+          "path": "/adac6223",
+          "headers": {}
         },
         "sockopt": {
           "dialerProxy": "front-cm"

@@ -26,7 +26,7 @@ proxies:
   tls: true
   servername: de5.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''

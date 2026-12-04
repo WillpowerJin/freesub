@@ -103,20 +103,18 @@ proxies:
   type: trojan
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
-  skip-cert-verify: false
+  skip-cert-verify: true
   ip-version: ipv4
   dialer-proxy: 前置选择
-- name: 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
-  server: v2new.nimbaha9.ir
-  port: 8080
+- name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  server: 156.245.236.104
+  port: 59317
   udp: true
   type: vless
-  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
+  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
   network: ws
   ws-opts:
-    path: /XDS45
-    headers:
-      Host: v2new.nimbaha9.ir
+    path: /adac6223
   ip-version: ipv4
   dialer-proxy: 前置选择
 proxy-providers:
@@ -140,7 +138,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796325821
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796388488
     interval: 21600
     proxy: DIRECT
     header:
@@ -194,7 +192,16 @@ proxy-groups:
   lazy: false
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
+- name: 台湾自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 30
+  timeout: 2000
+  max-failed-times: 2
+  tolerance: 150
+  lazy: false
+  proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -212,10 +219,11 @@ proxy-groups:
   type: select
   proxies:
   - 家宽自动
+  - 台湾自动
   - 全部自动
   - 前置自动
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 (移动家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
