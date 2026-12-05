@@ -43,30 +43,27 @@
       "settings": {
         "vnext": [
           {
-            "address": "172.64.88.98",
+            "address": "103.246.219.152",
             "port": 443,
             "users": [
               {
-                "id": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
-                "encryption": "none"
+                "id": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "1v5Vp5jsQ611A5dsm.PAges.dEV",
-          "allowInsecure": false,
-          "fingerprint": "chrome"
-        },
-        "wsSettings": {
-          "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
-          "headers": {
-            "Host": "1v5vp5jsq611a5dsm.pages.dev"
-          }
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.apple.com",
+          "fingerprint": "firefox",
+          "publicKey": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "shortId": "5524f861c3b5d537",
+          "spiderX": ""
         },
         "sockopt": {
           "dialerProxy": "front-cm"
