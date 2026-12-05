@@ -5,21 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: US122207.ssgreen.org
-  port: 443
+  server: 104.21.0.1
+  port: 2052
   udp: true
-  type: vmess
-  uuid: 003819b5-4c28-42df-a60a-e203f73e7e17
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: US122207.ssgreen.org
-  skip-cert-verify: false
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   network: ws
   ws-opts:
-    path: /wes
+    path: /rain1226
     headers:
-      Host: US122207.ssgreen.org
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select

@@ -43,39 +43,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "103.246.219.152",
-            "port": 443,
-            "users": [
-              {
-                "id": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.apple.com",
-          "fingerprint": "firefox",
-          "publicKey": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
-          "shortId": "5524f861c3b5d537",
-          "spiderX": ""
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n02",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "156.245.236.104",
             "port": 59317,
             "users": [
