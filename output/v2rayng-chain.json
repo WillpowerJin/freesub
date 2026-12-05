@@ -39,22 +39,34 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "trojan",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "12.217.32.106",
+            "address": "172.64.88.98",
             "port": 443,
-            "password": "5DBEA857D0AAD6AF2D056DC38500E67E"
+            "users": [
+              {
+                "id": "afa524de-2b93-4be9-b846-6bc88d8a2ce1",
+                "encryption": "none"
+              }
+            ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "ws",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "a7x2a06a22.boredgamings.xyz",
-          "allowInsecure": true
+          "serverName": "1v5Vp5jsQ611A5dsm.PAges.dEV",
+          "allowInsecure": false,
+          "fingerprint": "chrome"
+        },
+        "wsSettings": {
+          "path": "/vl/fbo164EXEqNcjQ9WdWcK?ed=2560",
+          "headers": {
+            "Host": "1v5vp5jsq611a5dsm.pages.dev"
+          }
         },
         "sockopt": {
           "dialerProxy": "front-cm"
