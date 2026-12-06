@@ -60,7 +60,7 @@
         "tlsSettings": {
           "serverName": "tw1.bbusxxxh.top",
           "allowInsecure": false,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "wsSettings": {
           "path": "/images",
