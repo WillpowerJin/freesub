@@ -96,15 +96,64 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 156.245.236.104
-  port: 59317
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  server: 103.246.219.153
+  port: 443
   udp: true
   type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
+  uuid: fcfa5730-09b4-4d98-bb4b-86cbe9d73d48
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: WbqaGptiDyTNTNIcYaezOCmmSJfli9mWY6hs30t-yz8
+    short-id: dd15c2dcc096ae67
+  servername: www.apple.com
+  client-fingerprint: firefox
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
+  server: xw1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: dabd7ab0701e8e66
+  servername: www.hdtou.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
+  server: xw600.tw.fastinterbf.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: 7dfc093ffd580612
+  servername: www.apple.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
+  server: se1.tw.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9a5548a6-411f-40b0-884f-546e30771741
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ildWsvggGwooyfw00t-m-sDbYorhHKZ7ZMFfpPHfxnA
+    short-id: 6421c05faa2eddd7
+  servername: www.apple.com
+  client-fingerprint: chrome
   ip-version: ipv4
   dialer-proxy: 前置选择
 proxy-providers:
@@ -128,7 +177,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796514636
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1796535342
     interval: 21600
     proxy: DIRECT
     header:
@@ -181,7 +230,10 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -201,7 +253,10 @@ proxy-groups:
   - 台湾自动
   - 全部自动
   - 前置自动
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 07 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
