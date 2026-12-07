@@ -5,13 +5,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "104.24.154.5",
-      "server_port": 8443,
-      "uuid": "bc591bd5-3fc9-9f3e-b194-939100000004",
+      "tag": "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe",
+      "server": "184.107.141.234",
+      "server_port": 443,
+      "uuid": "bf4d05cd-d7b3-44c5-96d2-7588d771f6ec",
       "tls": {
         "enabled": true,
-        "server_name": "flow-turbo-727.deloy10120.workers.dev",
+        "server_name": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,8 +20,9 @@
       },
       "transport": {
         "type": "ws",
+        "path": "/vless",
         "headers": {
-          "Host": "flow-turbo-727.deloy10120.workers.dev"
+          "Host": "wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev"
         }
       }
     },
@@ -30,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaohe"
+        "🇨🇦 加拿大 (Canada) 01 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
