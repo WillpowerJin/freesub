@@ -38,42 +38,6 @@
   ],
   "outbounds": [
     {
-      "tag": "n01",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "tww.cf.877774.xyz",
-            "port": 443,
-            "users": [
-              {
-                "id": "2c366360-0333-4738-9423-6d5b378e3594",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "tw1.bbusxxxh.top",
-          "allowInsecure": false,
-          "fingerprint": "firefox"
-        },
-        "wsSettings": {
-          "path": "/images",
-          "headers": {
-            "Host": "tw1.bbusxxxh.top"
-          }
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
       "tag": "front-cm",
       "protocol": "vless",
       "settings": {
@@ -187,27 +151,8 @@
       {
         "type": "field",
         "network": "tcp,udp",
-        "balancerTag": "chain"
-      }
-    ],
-    "balancers": [
-      {
-        "tag": "chain",
-        "selector": [
-          "n"
-        ],
-        "strategy": {
-          "type": "leastPing"
-        }
+        "outboundTag": "front-cm"
       }
     ]
-  },
-  "observatory": {
-    "subjectSelector": [
-      "n"
-    ],
-    "probeUrl": "http://www.gstatic.com/generate_204",
-    "probeInterval": "30s",
-    "enableConcurrency": true
   }
 }
