@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 196.198.111.206
+  server: 196.198.111.205
   port: 8443
   udp: true
   type: vless
@@ -13,8 +13,8 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: true
-  client-fingerprint: edge
+  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
   server: 2.27.243.120
   port: 443
