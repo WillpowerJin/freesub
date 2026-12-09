@@ -31,7 +31,7 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 196.198.111.197
+  server: 196.198.111.206
   port: 8443
   udp: true
   type: vless
@@ -39,7 +39,7 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
+  skip-cert-verify: true
   client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
