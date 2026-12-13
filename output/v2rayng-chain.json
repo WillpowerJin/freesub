@@ -43,11 +43,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "154.9.247.40",
+            "address": "188.132.174.106",
             "port": 443,
             "users": [
               {
-                "id": "3963f2bd-4aea-4461-b8e5-d485c76de9ce",
+                "id": "45e66283-51ea-4184-8104-bef27b73b989",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -59,10 +59,10 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.cloudflare.com",
+          "serverName": "6eceedt.tr2.safetunn.shop",
           "fingerprint": "firefox",
-          "publicKey": "5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I",
-          "shortId": "67e88077ab331caa",
+          "publicKey": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "shortId": "35743ad235e9b7aa",
           "spiderX": ""
         },
         "sockopt": {
