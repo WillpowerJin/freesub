@@ -43,7 +43,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "188.132.174.106",
+            "address": "6eceedt.tr2.safetunn.shop",
             "port": 443,
             "users": [
               {
@@ -60,7 +60,7 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "6eceedt.tr2.safetunn.shop",
-          "fingerprint": "firefox",
+          "fingerprint": "chrome",
           "publicKey": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
           "shortId": "35743ad235e9b7aa",
           "spiderX": ""
