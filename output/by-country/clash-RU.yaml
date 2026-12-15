@@ -5,16 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 188.130.139.13
-  port: 8506
+  server: 222.167.237.177
+  port: 443
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: figuno.karzino-connected.com
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 86851c9f1da3ba07
 proxy-groups:
 - name: PROXIES
   type: select
