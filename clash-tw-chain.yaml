@@ -96,6 +96,37 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  server: 136.176.200.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  server: 136.176.200.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  ip-version: ipv4
+  dialer-proxy: 前置选择
 proxy-providers:
   前置订阅:
     type: http
@@ -117,7 +148,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797342365
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797409587
     interval: 21600
     proxy: DIRECT
     header:
@@ -161,6 +192,27 @@ proxy-groups:
   use:
   - 前置订阅
   exclude-filter: Trojan
+- name: 家宽自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 30
+  timeout: 2000
+  max-failed-times: 2
+  tolerance: 150
+  lazy: false
+  proxies:
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+- name: 台湾自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 30
+  timeout: 2000
+  max-failed-times: 2
+  tolerance: 150
+  lazy: false
+  proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -177,8 +229,13 @@ proxy-groups:
 - name: PROXIES
   type: select
   proxies:
+  - 家宽自动
+  - 台湾自动
   - 全部自动
   - 前置自动
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
