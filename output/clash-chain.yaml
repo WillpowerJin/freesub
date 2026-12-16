@@ -96,7 +96,22 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
-- name: 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -148,7 +163,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797409587
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797454215
     interval: 21600
     proxy: DIRECT
     header:
@@ -201,7 +216,8 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
 - name: 台湾自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -233,7 +249,8 @@ proxy-groups:
   - 台湾自动
   - 全部自动
   - 前置自动
-  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
 rules:

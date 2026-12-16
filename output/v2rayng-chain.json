@@ -39,6 +39,39 @@
   "outbounds": [
     {
       "tag": "n01",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "87.82.61.106",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "fingerprint": "chrome",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "spiderX": ""
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n02",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -57,7 +90,7 @@
       }
     },
     {
-      "tag": "n02",
+      "tag": "n03",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -76,7 +109,7 @@
       }
     },
     {
-      "tag": "n03",
+      "tag": "n04",
       "protocol": "vmess",
       "settings": {
         "vnext": [
