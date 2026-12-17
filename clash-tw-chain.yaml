@@ -96,22 +96,7 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
-  server: 87.82.61.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-  ip-version: ipv4
-  dialer-proxy: 前置选择
-- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -130,6 +115,32 @@ proxies:
   ip-version: ipv4
   dialer-proxy: 前置选择
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  server: 136.176.200.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
+  server: 136.176.200.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
   server: 136.176.200.6
   port: 11371
   udp: true
@@ -163,7 +174,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797454215
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797481914
     interval: 21600
     proxy: DIRECT
     header:
@@ -216,8 +227,7 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
 - name: 台湾自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -229,6 +239,8 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -249,10 +261,11 @@ proxy-groups:
   - 台湾自动
   - 全部自动
   - 前置自动
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT

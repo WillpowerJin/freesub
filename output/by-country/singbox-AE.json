@@ -31,7 +31,7 @@
         "server_name": "eng.milas.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -64,7 +64,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
-      "server": "217.60.132.14",
+      "server": "217.60.132.11",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
       "flow": "xtls-rprx-vision",
@@ -85,7 +85,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
-      "server": "217.60.132.11",
+      "server": "217.60.132.14",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
       "flow": "xtls-rprx-vision",
