@@ -96,7 +96,41 @@ proxies:
     headers:
       Host: yx.jinjin909.ggff.net
   ip-version: ipv4
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  server: 66.132.239.9
+  port: 1443
+  udp: true
+  type: vless
+  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4
+    short-id: c0056ef5
+  servername: v1-dy.ixigua.com
+  client-fingerprint: firefox
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  server: 123.31.38.177
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  udp: true
+  type: trojan
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
+  ip-version: ipv4
+  dialer-proxy: 前置选择
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -112,7 +146,7 @@ proxies:
   ip-version: ipv4
   dialer-proxy: 前置选择
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
-  server: 136.176.200.9
+  server: 136.176.200.18
   port: 19999
   udp: true
   type: ss
@@ -121,7 +155,7 @@ proxies:
   ip-version: ipv4
   dialer-proxy: 前置选择
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   udp: true
   type: ss
@@ -143,19 +177,6 @@ proxies:
   ip-version: ipv4
   dialer-proxy: 前置选择
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 136.176.200.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  ip-version: ipv4
-  dialer-proxy: 前置选择
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   server: 136.176.200.6
   port: 11371
   udp: true
@@ -189,7 +210,7 @@ proxy-providers:
       lazy: false
   全部套链:
     type: http
-    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797510162
+    url: https://cdn.jsdelivr.net/gh/WillpowerJin/freesub@main/output/clash.yaml?v=1797544268
     interval: 21600
     proxy: DIRECT
     header:
@@ -242,7 +263,10 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
 - name: 台湾自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -252,11 +276,11 @@ proxy-groups:
   tolerance: 150
   lazy: false
   proxies:
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
 - name: 全部自动
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -277,12 +301,15 @@ proxy-groups:
   - 台湾自动
   - 全部自动
   - 前置自动
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaohe
+  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 (家宽) - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) R64 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaohe
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
 rules:
 - DOMAIN-SUFFIX,ggff.net,DIRECT
 - DOMAIN-SUFFIX,090227.xyz,DIRECT
