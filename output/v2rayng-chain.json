@@ -39,18 +39,32 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "shadowsocks",
+      "protocol": "vless",
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "123.31.38.177",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "87.82.61.106",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
       },
       "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "fingerprint": "chrome",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "spiderX": ""
+        },
         "sockopt": {
           "dialerProxy": "front-cm"
         }
@@ -77,6 +91,25 @@
     },
     {
       "tag": "n03",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "136.176.200.18",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "streamSettings": {
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n04",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -106,7 +139,7 @@
       }
     },
     {
-      "tag": "n04",
+      "tag": "n05",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -136,7 +169,7 @@
       }
     },
     {
-      "tag": "n05",
+      "tag": "n06",
       "protocol": "vmess",
       "settings": {
         "vnext": [

@@ -32,7 +32,7 @@
       "tls": {
         "enabled": true,
         "server_name": "liked-doe.otter826.click",
-        "insecure": true
+        "insecure": false
       }
     },
     {
@@ -44,7 +44,7 @@
       "tls": {
         "enabled": true,
         "server_name": "inviting-serval.otter826.click",
-        "insecure": false
+        "insecure": true
       }
     },
     {
