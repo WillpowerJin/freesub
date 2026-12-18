@@ -39,31 +39,22 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "vless",
+      "protocol": "trojan",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "66.132.239.9",
-            "port": 1443,
-            "users": [
-              {
-                "id": "003be168-dcbe-4039-84c3-4af09cf9935e",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
+            "address": "pqhinet.lajichang.xyz",
+            "port": 2053,
+            "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1"
           }
         ]
       },
       "streamSettings": {
         "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "v1-dy.ixigua.com",
-          "fingerprint": "firefox",
-          "publicKey": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
-          "shortId": "c0056ef5",
-          "spiderX": ""
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "bing.com",
+          "allowInsecure": true
         },
         "sockopt": {
           "dialerProxy": "front-cm"
@@ -119,7 +110,7 @@
       "settings": {
         "servers": [
           {
-            "address": "136.176.200.18",
+            "address": "136.176.200.9",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -138,7 +129,7 @@
       "settings": {
         "servers": [
           {
-            "address": "136.176.200.9",
+            "address": "136.176.200.18",
             "port": 19999,
             "method": "aes-256-gcm",
             "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -157,8 +148,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.15",
-            "port": 11371,
+            "address": "136.176.200.8",
+            "port": 1270,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -187,8 +178,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.8",
-            "port": 1270,
+            "address": "136.176.200.6",
+            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
