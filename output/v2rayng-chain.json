@@ -43,9 +43,9 @@
       "settings": {
         "servers": [
           {
-            "address": "pqhinet.lajichang.xyz",
-            "port": 2053,
-            "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1"
+            "address": "iikk.j7qe.47mb.a.rros.cc",
+            "port": 9444,
+            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
           }
         ]
       },
@@ -53,7 +53,7 @@
         "network": "tcp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "bing.com",
+          "serverName": "iikk.j7qe.47mb.a.rros.cc",
           "allowInsecure": true
         },
         "sockopt": {
@@ -82,30 +82,6 @@
     },
     {
       "tag": "n03",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "iikk.j7qe.47mb.a.rros.cc",
-            "port": 9444,
-            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "iikk.j7qe.47mb.a.rros.cc",
-          "allowInsecure": true
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n04",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -124,7 +100,7 @@
       }
     },
     {
-      "tag": "n05",
+      "tag": "n04",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -143,7 +119,67 @@
       }
     },
     {
+      "tag": "n05",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.6",
+            "port": 11371,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
       "tag": "n06",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.8",
+            "port": 1270,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n07",
       "protocol": "vmess",
       "settings": {
         "vnext": [
