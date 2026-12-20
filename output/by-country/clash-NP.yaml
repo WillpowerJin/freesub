@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
-  server: 147.136.86.16
+  server: 147.136.86.7
   port: 52014
   udp: true
   type: vless
@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
-  server: 147.136.86.7
+  server: 147.136.86.16
   port: 52014
   udp: true
   type: vless
