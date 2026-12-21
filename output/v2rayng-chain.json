@@ -58,14 +58,38 @@
     },
     {
       "tag": "n02",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "iikk.j7qe.47mb.a.rros.cc",
+            "port": 9444,
+            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "iikk.j7qe.47mb.a.rros.cc",
+          "allowInsecure": true
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n03",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
           {
-            "address": "136.176.200.9",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "trtn.fusetea.ir",
+            "port": 4050,
+            "method": "chacha20-ietf-poly1305",
+            "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
           }
         ]
       },
@@ -76,7 +100,7 @@
       }
     },
     {
-      "tag": "n03",
+      "tag": "n04",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -95,7 +119,56 @@
       }
     },
     {
-      "tag": "n04",
+      "tag": "n05",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "136.176.200.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "streamSettings": {
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n06",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.15",
+            "port": 11371,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n07",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -125,43 +198,13 @@
       }
     },
     {
-      "tag": "n05",
+      "tag": "n08",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
             "address": "136.176.200.8",
             "port": 1270,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n06",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.176.200.15",
-            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
