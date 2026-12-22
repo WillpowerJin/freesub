@@ -39,6 +39,42 @@
   "outbounds": [
     {
       "tag": "n01",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.66.47.45",
+            "port": 2083,
+            "users": [
+              {
+                "id": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "wk1.f1w.de5.net",
+          "allowInsecure": false,
+          "fingerprint": "chrome"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "wk1.f1w.de5.net"
+          }
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n02",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -57,7 +93,50 @@
       }
     },
     {
-      "tag": "n02",
+      "tag": "n03",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "iikk.j7qe.47mb.a.rros.cc",
+            "port": 9444,
+            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "iikk.j7qe.47mb.a.rros.cc",
+          "allowInsecure": true
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n04",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "136.176.200.18",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "streamSettings": {
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n05",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -76,7 +155,7 @@
       }
     },
     {
-      "tag": "n03",
+      "tag": "n06",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -106,7 +185,37 @@
       }
     },
     {
-      "tag": "n04",
+      "tag": "n07",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.15",
+            "port": 11371,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n08",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -136,13 +245,13 @@
       }
     },
     {
-      "tag": "n05",
+      "tag": "n09",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.15",
-            "port": 11371,
+            "address": "136.176.200.8",
+            "port": 1270,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -159,6 +268,39 @@
         "tlsSettings": {
           "serverName": "xmfhlpy.com",
           "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n10",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.7",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "fingerprint": "random",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "spiderX": ""
         },
         "sockopt": {
           "dialerProxy": "front-cm"
