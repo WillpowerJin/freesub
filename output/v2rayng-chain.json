@@ -39,42 +39,6 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.66.47.45",
-            "port": 2083,
-            "users": [
-              {
-                "id": "d342d11e-d424-4583-b36e-524ab1f0afa4",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "wk1.f1w.de5.net",
-          "allowInsecure": false,
-          "fingerprint": "chrome"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "wk1.f1w.de5.net"
-          }
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n02",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -93,7 +57,7 @@
       }
     },
     {
-      "tag": "n03",
+      "tag": "n02",
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -117,7 +81,55 @@
       }
     },
     {
+      "tag": "n03",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "f01.fzvip1.com",
+            "port": 27120,
+            "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.biliimg.com",
+          "allowInsecure": true
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
       "tag": "n04",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "f01.fzvip1.com",
+            "port": 27190,
+            "password": "bd596c57-76fe-4da7-8832-4fa46c67d02d"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.biliimg.com",
+          "allowInsecure": true
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n05",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -136,7 +148,7 @@
       }
     },
     {
-      "tag": "n05",
+      "tag": "n06",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -155,67 +167,7 @@
       }
     },
     {
-      "tag": "n06",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.176.200.17",
-            "port": 1270,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
       "tag": "n07",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.176.200.15",
-            "port": 11371,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n08",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -245,13 +197,13 @@
       }
     },
     {
-      "tag": "n09",
+      "tag": "n08",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.8",
-            "port": 1270,
+            "address": "136.176.200.15",
+            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -275,7 +227,7 @@
       }
     },
     {
-      "tag": "n10",
+      "tag": "n09",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -301,6 +253,64 @@
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "shortId": "d4b7e8c1a9f2b3e5",
           "spiderX": ""
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n10",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.17",
+            "port": 1270,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n11",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "156.245.236.104",
+            "port": 59317,
+            "users": [
+              {
+                "id": "adac6223-170c-4f1c-8f52-88e5b4020673",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/adac6223",
+          "headers": {}
         },
         "sockopt": {
           "dialerProxy": "front-cm"
