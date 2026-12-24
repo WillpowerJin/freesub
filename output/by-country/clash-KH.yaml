@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇰🇭 柬埔寨 (Cambodia) 04 - xiaohe
-  server: 164.37.216.16
+  server: 164.37.216.7
   port: 52014
   udp: true
   type: vless
@@ -43,7 +43,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe
-  server: 164.37.216.7
+  server: 164.37.216.16
   port: 52014
   udp: true
   type: vless
