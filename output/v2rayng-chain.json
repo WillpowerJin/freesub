@@ -62,25 +62,6 @@
       "settings": {
         "servers": [
           {
-            "address": "136.176.200.9",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "streamSettings": {
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n03",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
             "address": "136.176.200.18",
             "port": 19999,
             "method": "aes-256-gcm",
@@ -95,42 +76,12 @@
       }
     },
     {
-      "tag": "n04",
+      "tag": "n03",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.17",
-            "port": 1270,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n05",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.176.200.6",
+            "address": "136.176.200.15",
             "port": 11371,
             "users": [
               {
@@ -155,7 +106,7 @@
       }
     },
     {
-      "tag": "n06",
+      "tag": "n04",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -188,13 +139,13 @@
       }
     },
     {
-      "tag": "n07",
+      "tag": "n05",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.15",
-            "port": 11371,
+            "address": "136.176.200.17",
+            "port": 1270,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -218,13 +169,43 @@
       }
     },
     {
-      "tag": "n08",
+      "tag": "n06",
       "protocol": "vmess",
       "settings": {
         "vnext": [
           {
             "address": "136.176.200.8",
             "port": 1270,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n07",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.6",
+            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
