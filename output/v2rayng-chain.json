@@ -100,8 +100,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.17",
-            "port": 1270,
+            "address": "136.176.200.15",
+            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -130,7 +130,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.8",
+            "address": "136.176.200.17",
             "port": 1270,
             "users": [
               {
@@ -160,8 +160,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.15",
-            "port": 11371,
+            "address": "136.176.200.8",
+            "port": 1270,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -186,6 +186,36 @@
     },
     {
       "tag": "n07",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.6",
+            "port": 11371,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n08",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -211,36 +241,6 @@
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "shortId": "d4b7e8c1a9f2b3e5",
           "spiderX": ""
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n08",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "136.176.200.6",
-            "port": 11371,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
         },
         "sockopt": {
           "dialerProxy": "front-cm"
