@@ -46,22 +46,13 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇸 冰岛 (Iceland) 04 - xiaohe",
-      "server": "45.133.192.254",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇸 冰岛 (Iceland) 01 - xiaohe",
         "🇮🇸 冰岛 (Iceland) 02 - xiaohe",
-        "🇮🇸 冰岛 (Iceland) 03 - xiaohe",
-        "🇮🇸 冰岛 (Iceland) 04 - xiaohe"
+        "🇮🇸 冰岛 (Iceland) 03 - xiaohe"
       ]
     },
     {
@@ -70,8 +61,7 @@
       "outbounds": [
         "🇮🇸 冰岛 (Iceland) 01 - xiaohe",
         "🇮🇸 冰岛 (Iceland) 02 - xiaohe",
-        "🇮🇸 冰岛 (Iceland) 03 - xiaohe",
-        "🇮🇸 冰岛 (Iceland) 04 - xiaohe"
+        "🇮🇸 冰岛 (Iceland) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
