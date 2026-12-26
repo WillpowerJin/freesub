@@ -77,35 +77,18 @@
     },
     {
       "tag": "n03",
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "104.18.125.141",
-            "port": 443,
-            "users": [
-              {
-                "id": "54a84681-99f5-4cff-b42a-832746b0877d",
-                "encryption": "none"
-              }
-            ]
+            "address": "136.176.200.9",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
           }
         ]
       },
       "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "xx.jimobenpao.com",
-          "allowInsecure": false,
-          "fingerprint": "chrome"
-        },
-        "wsSettings": {
-          "path": "/",
-          "headers": {
-            "Host": "xx.jimobenpao.com"
-          }
-        },
         "sockopt": {
           "dialerProxy": "front-cm"
         }
@@ -117,8 +100,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.17",
-            "port": 1270,
+            "address": "136.176.200.6",
+            "port": 11371,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -177,8 +160,8 @@
       "settings": {
         "vnext": [
           {
-            "address": "136.176.200.6",
-            "port": 11371,
+            "address": "136.176.200.17",
+            "port": 1270,
             "users": [
               {
                 "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -203,6 +186,39 @@
     },
     {
       "tag": "n07",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.7",
+            "port": 52014,
+            "users": [
+              {
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "cloudflare.com",
+          "fingerprint": "random",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "shortId": "d4b7e8c1a9f2b3e5",
+          "spiderX": ""
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n08",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -225,6 +241,42 @@
         "tlsSettings": {
           "serverName": "xmfhlpy.com",
           "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n09",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "bestcf.030101.xyz",
+            "port": 443,
+            "users": [
+              {
+                "id": "54a84681-99f5-4cff-b42a-832746b0877d",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xx.jimobenpao.com",
+          "allowInsecure": false,
+          "fingerprint": "chrome"
+        },
+        "wsSettings": {
+          "path": "/",
+          "headers": {
+            "Host": "xx.jimobenpao.com"
+          }
         },
         "sockopt": {
           "dialerProxy": "front-cm"
