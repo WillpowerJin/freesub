@@ -31,12 +31,12 @@ proxies:
   tls: true
   servername: germanyhetz.onlineblog.ir
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
-      Host: germanyhetz.onlineblog.ir
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
