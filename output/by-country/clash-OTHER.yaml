@@ -5,20 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  port: 443
+  server: 172.64.155.209
+  port: 8443
   udp: true
-  type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
+  servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /AXiiovrXQp
+    path: /lMnsZUN4/
     headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
