@@ -5,13 +5,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe",
-      "server": "157.90.163.56",
+      "tag": "🌐 其他地区 (Other) 01 - xiaohe",
+      "server": "lay-prairie-corporation-lines.trycloudflare.com",
       "server_port": 443,
-      "uuid": "fc66f21f-419c-41ff-8753-2c4c96a29dfd",
+      "uuid": "73cb2e66-0fe3-463d-96b5-ddc2ffbb7050",
       "tls": {
         "enabled": true,
-        "server_name": "nam.node-37.ir",
+        "server_name": "lay-prairie-corporation-lines.trycloudflare.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,9 +20,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/",
+        "path": "/AXiiovrXQp",
         "headers": {
-          "Host": "nam.node-37.ir"
+          "Host": "lay-prairie-corporation-lines.trycloudflare.com"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇮 斯洛文尼亚 (Slovenia) 01 - xiaohe"
+        "🌐 其他地区 (Other) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
