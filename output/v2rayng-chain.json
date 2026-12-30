@@ -39,109 +39,6 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "126.25.69.241",
-            "port": 2082,
-            "users": [
-              {
-                "id": "3b819471-cb38-41a8-ad11-81325bc16ee3",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
-          "headers": {}
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n02",
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "123.31.38.177",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "streamSettings": {
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n03",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "103.225.22.54",
-            "port": 56780,
-            "users": [
-              {
-                "id": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-          "headers": {
-            "Host": "www.bing.com"
-          }
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n04",
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "iikk.j7qe.47mb.a.rros.cc",
-            "port": 9444,
-            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "iikk.j7qe.47mb.a.rros.cc",
-          "allowInsecure": true
-        },
-        "sockopt": {
-          "dialerProxy": "front-cm"
-        }
-      }
-    },
-    {
-      "tag": "n05",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -160,7 +57,7 @@
       }
     },
     {
-      "tag": "n06",
+      "tag": "n02",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -190,7 +87,7 @@
       }
     },
     {
-      "tag": "n07",
+      "tag": "n03",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -213,6 +110,63 @@
         "tlsSettings": {
           "serverName": "xmfhlpy.com",
           "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n04",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "130.94.36.68",
+            "port": 443,
+            "users": [
+              {
+                "id": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ubuntu.com",
+          "fingerprint": "chrome",
+          "publicKey": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
+          "shortId": "5d8f27f6f68c50ed",
+          "spiderX": ""
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n05",
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "iikk.j7qe.47mb.a.rros.cc",
+            "port": 9444,
+            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "iikk.j7qe.47mb.a.rros.cc",
+          "allowInsecure": true
         },
         "sockopt": {
           "dialerProxy": "front-cm"
