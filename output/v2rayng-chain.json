@@ -39,19 +39,13 @@
   "outbounds": [
     {
       "tag": "n01",
-      "protocol": "vmess",
+      "protocol": "trojan",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "136.176.200.17",
-            "port": 1270,
-            "users": [
-              {
-                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
+            "address": "iikk.j7qe.47mb.a.rros.cc",
+            "port": 9444,
+            "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk"
           }
         ]
       },
@@ -59,8 +53,8 @@
         "network": "tcp",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "xmfhlpy.com",
-          "allowInsecure": false
+          "serverName": "iikk.j7qe.47mb.a.rros.cc",
+          "allowInsecure": true
         },
         "sockopt": {
           "dialerProxy": "front-cm"
@@ -69,6 +63,37 @@
     },
     {
       "tag": "n02",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "103.225.22.54",
+            "port": 56780,
+            "users": [
+              {
+                "id": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+          "headers": {
+            "Host": "www.bing.com"
+          }
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n03",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -98,18 +123,18 @@
       }
     },
     {
-      "tag": "n03",
-      "protocol": "vless",
+      "tag": "n04",
+      "protocol": "vmess",
       "settings": {
         "vnext": [
           {
-            "address": "130.94.36.68",
-            "port": 443,
+            "address": "136.176.200.17",
+            "port": 1270,
             "users": [
               {
-                "id": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
               }
             ]
           }
@@ -117,13 +142,40 @@
       },
       "streamSettings": {
         "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.ubuntu.com",
-          "fingerprint": "chrome",
-          "publicKey": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
-          "shortId": "5d8f27f6f68c50ed",
-          "spiderX": ""
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n05",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "136.176.200.8",
+            "port": 1270,
+            "users": [
+              {
+                "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "xmfhlpy.com",
+          "allowInsecure": false
         },
         "sockopt": {
           "dialerProxy": "front-cm"
