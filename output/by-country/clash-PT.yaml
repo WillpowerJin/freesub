@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇹 葡萄牙 (Portugal) 04 - xiaohe
-  server: 185.222.203.9
+  server: 185.222.203.18
   port: 19999
   udp: true
   type: ss
