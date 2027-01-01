@@ -39,6 +39,89 @@
   "outbounds": [
     {
       "tag": "n01",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "103.225.22.54",
+            "port": 56780,
+            "users": [
+              {
+                "id": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+          "headers": {
+            "Host": "www.bing.com"
+          }
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n02",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "209.9.201.184",
+            "port": 443,
+            "users": [
+              {
+                "id": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "fastcdn.hoyoverse.com",
+          "fingerprint": "ios",
+          "publicKey": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
+          "shortId": "e9d638b375f67e5b",
+          "spiderX": ""
+        },
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n03",
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "123.31.38.177",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "streamSettings": {
+        "sockopt": {
+          "dialerProxy": "front-cm"
+        }
+      }
+    },
+    {
+      "tag": "n04",
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -62,7 +145,7 @@
       }
     },
     {
-      "tag": "n02",
+      "tag": "n05",
       "protocol": "shadowsocks",
       "settings": {
         "servers": [
@@ -81,7 +164,7 @@
       }
     },
     {
-      "tag": "n03",
+      "tag": "n06",
       "protocol": "vmess",
       "settings": {
         "vnext": [
@@ -111,7 +194,7 @@
       }
     },
     {
-      "tag": "n04",
+      "tag": "n07",
       "protocol": "vmess",
       "settings": {
         "vnext": [
